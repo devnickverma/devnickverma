@@ -1,93 +1,42 @@
-<h1 align="center">Hi 👋, I'm Nikhil Verma</h1>
-<h3 align="center">An AI/ML Enthusiast & Software Developer from India</h3>
+# Hi, I'm Nikhil Verma 👋
+Computer Science Graduate, Python Backend & Full-Stack Developer · Based in India 🇮🇳
 
-<div align="center">
-  <img src="https://profile-counter.glitch.me/devnickverma/count.svg?" />
-</div>
+Building REST APIs, asynchronous job queues, full-stack web & mobile apps, and applied AI systems.
 
-###
+I design and build Python backend services and full-stack applications across REST APIs, relational databases, OAuth authentication, multimodal media processing, and Docker/GitHub Actions workflows.
 
-I am a <strong>quick learner</strong> and a <strong>team player</strong> with a strong interest in building intelligent, practical, and human-centric applications. I enjoy working on AI/ML systems, computer vision, and backend-driven projects, while also leveraging modern web and mobile technologies to deliver complete, end-to-end solutions.
-<br/><br/>
+[Portfolio](https://devnickverma.vercel.app) · [LinkedIn](https://linkedin.com/in/devnickverma) · [GitHub](https://github.com/devnickverma) · [Email](mailto:devnickverma@gmail.com)
 
-<li>🔭 I’m currently working on <strong>an AI/ML-based project</strong> <a href"https://github.com/devnickverma/Let-s_Fight">Let's Fight</a></li>
-<li>🌱 I’m currently learning and exploring <strong>AI/ML, Computer Vision, and Generative AI</strong></li>
-<li>👨‍💻 All of my projects are available at <a href="https://devnickverma.github.io/portfolio/">my portfolio</a></li>
-<li>📫 How to reach me: <strong>devnickverma@gmail.com</strong></li>
-<li>⚡ Fun fact: <strong>I enjoy turning complex problems into clean, structured solutions—both in code and in design.</strong></li>
+## What I work on
 
+* **Backend & APIs:** Flask, Node.js, Express.js, REST APIs, and Streamlit on PostgreSQL, Supabase, MySQL, and SQLite.
+* **Frontend & Mobile:** React.js, Next.js, React Native, HTML, CSS, and Bootstrap.
+* **Data & ML:** PostgreSQL, Supabase, MySQL, SQLite, NumPy, Pandas, Scikit-learn, and Matplotlib.
+* **AI, Media & Automation:** Gemini API, Deepgram API, OpenCV, MediaPipe, dlib, FFmpeg, and n8n.
+* **DevOps & Tools:** Docker, GitHub Actions, Streamlit Cloud, Git, GitHub, Linux, Postman, Cursor, and Claude Code.
 
-## 👨🏽‍🤝‍👨🏾 Socials
+## Selected internship & project work
 
-<div align="left">
-<p align="left">
-  <a href="https://twitter.com/devnickverma" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="devnickverma" height="50" width="60" style="margin-right: 15px;" />
-  </a>
-  <a href="https://linkedin.com/in/devnickverma" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="devnickverma" height="50" width="60" style="margin-right: 15px;" />
-  </a>
-  <a href="https://www.leetcode.com/devnickverma" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="devnickverma" height="50" width="60" style="margin-right: 15px;" />
-  </a>
-  <a href="https://auth.geeksforgeeks.org/user/devnick" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="devnick" height="50" width="60" />
-  </a>
-</p>
-</div>
+* **Indew Technology Pvt. Ltd. (Jul 2025–Aug 2025):** Built and refined responsive UI components using HTML, CSS, JavaScript, and React, assisted in developing a Python authentication module, and collaborated through Git/GitHub workflows.
+* **TechnoHacks Solutions Pvt. Ltd. (Jun 2024):** Developed responsive frontend components with HTML, CSS, and JavaScript and assisted with backend testing.
+* **AURIA 25 (II Cooplearning Congress, Spain):** Won Best Project for an India-Spain n8n workflow.
+* **Hackathons:** 2nd place at TechXLR8 Hackathon, National Grand Finale Finalist at TechNova 2025 National Hackathon, and Round 2 shortlist at Adobe India Hackathon 2025.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=devnickverma&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## Projects
 
-## 🦾 Skills
+| Project | What it does | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **BioAttend** | Multimodal AI attendance management system with role-based portals, 68-point landmark alignment, CPU-optimized Resemblyzer voice encoding (~0.07s load time), 0 false positives across 86 non-enrolled faces, Docker containerization, and GitHub Actions CI/keep-alive cron. | Python · Streamlit · Flask · Supabase · Docker · GitHub Actions | [GitHub](https://github.com/devnickverma/BioAttend) |
+| **NarrateIt** | Multimodal full-stack SaaS product converting PDF documents into 1080p narrated videos with Google OAuth 2.0, private Supabase storage, PostgreSQL job queues, Gemini multimodal narration, and Deepgram TTS. | Next.js · React · Python · PyMuPDF · FFmpeg · PostgreSQL · Gemini API · Deepgram TTS | [GitHub](https://github.com/devnickverma/NarrateIt) |
+| **NagarMitram** | Civic engagement platform for issue reporting and live status tracking with relational PostgreSQL schemas, Row Level Security policies, automated workflow triggers, and Supabase storage. | React Native · Next.js · PostgreSQL · Supabase | [GitHub](https://github.com/devnickverma/NagarMitram) |
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=materialui" height="40" alt="materialui logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bootstrap" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vite" height="40" alt="vite logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postman" height="40" alt="postman logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=replit" height="40" alt="replit logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=c" height="40" alt="c logo"  />
-  <img width="12" />
-</div>
+## Certifications
 
+* **McKinsey.org Forward Program** — McKinsey & Company (Jul 2025)
+* **Applications of AI for Anomaly Detection** — NVIDIA (Apr 2025)
+* **Fundamentals of Deep Learning** — NVIDIA (Apr 2025)
+* **TCS ION Career Edge - Young Professional** — TCS (May 2025)
 
-## 📈 GitHub Stats
+## Get in touch
 
-|<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=devnickverma&theme=dark" height="180em" /> | <img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=devnickverma&theme=dark" height="180em" /> |
-|:---:|:---:|
-|<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=devnickverma&theme=dark" height="180em" /> | <img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=devnickverma&theme=dark" height="180em" /> |
-| ![GitHub Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=devnickverma&theme=dark&hide_border=false) | ![GitHub Contributor Stats](https://github-contributor-stats.vercel.app/api?username=devnickverma&limit=5&theme=dark&combine_all_yearly_contributions=true) |
-|<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=devnickverma&theme=dark" height="180em" /> | <img align="left" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devnickverma&layout=compact&theme=dark" alt="devnickverma" />|
-
-
-
-<h2 align="left">⚡Activity Graph</h2>
-<img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=devnickverma&theme=github"/>
+Want to talk about a project or a role? Email me at [devnickverma@gmail.com](mailto:devnickverma@gmail.com).
